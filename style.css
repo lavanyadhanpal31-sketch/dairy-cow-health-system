@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f5f0;
+    color: #24352a;
+}
+
+header {
+    background: #176b45;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background: #124f36;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a9e6c1;
+}
+
+.welcome {
+    text-align: center;
+    padding: 40px 15px;
+    background: #dcefe1;
+}
+
+.welcome p {
+    margin-top: 12px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    min-width: 180px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.card p {
+    font-size: 30px;
+    margin-top: 15px;
+    color: #176b45;
+    font-weight: bold;
+}
+
+h2 {
+    margin-bottom: 18px;
+    color: #176b45;
+}
+
+form {
+    display: grid;
+    gap: 15px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px;
+    background: #176b45;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #124f36;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #176b45;
+    color: white;
+}
+
+.normal {
+    color: green;
+    font-weight: bold;
+}
+
+.warning {
+    color: #c62828;
+    font-weight: bold;
+}
+
+#alerts {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #124f36;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+.historyBox {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.editBtn {
+    background: #e4a329;
+    color: black;
+    margin-bottom: 5px;
+}
+
+.deleteBtn {
+    background: #c62828;
+}
+
+#historyData td {
+    font-size: 14px;
+}

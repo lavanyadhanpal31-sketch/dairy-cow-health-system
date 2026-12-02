@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dairy Cow Health Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🐄 Dairy Cow Health Monitoring</h1>
+    <p>Smart Livestock Health System</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#addCow">Add Cow</a>
+    <a href="#cowDetails">Cow Details</a>
+    <a href="#alertBox">Health Alerts</a>
+    <a href="#history">History</a>
+</nav>
+
+<section id="home" class="welcome">
+    <h2>Welcome to Smart Dairy Farm</h2>
+    <p>Monitor cattle records and review health readings.</p>
+</section>
+
+<section id="dashboard" class="container">
+    <h2>Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Cows</h3>
+            <p id="total">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Normal Readings</h3>
+            <p id="healthy">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Flagged Readings</h3>
+            <p id="warning">0</p>
+        </div>
+    </div>
+</section>
+
+<section id="addCow" class="container">
+    <h2>Add Cow Details</h2>
+
+    <form id="cowForm">
+        <input type="text" id="cowId"
+            placeholder="Cow ID (e.g. COW-04)" required>
+
+        <input type="text" id="cowName"
+            placeholder="Cow Name" required>
+
+        <input type="number" id="cowTemp"
+            placeholder="Temperature °C" step="0.1" required>
+
+        <input type="text" id="cowActivity"
+            placeholder="Activity (Active / Normal / Low)" required>
+
+        <button type="submit">Add Cow</button>
+    </form>
+</section>
+
+<section id="cowDetails" class="container">
+    <h2>Cow Health Details</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Temperature</th>
+                <th>Activity</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="cowData"></tbody>
+    </table>
+</section>
+<section id="history" class="container">
+    <h2>Health History</h2>
+
+    <div class="historyBox">
+        <table>
+            <thead>
+                <tr>
+                    <th>Cow ID</th>
+                    <th>Event</th>
+                    <th>Details</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="historyData"></tbody>
+        </table>
+    </div>
+</section>
+<section id="alertBox" class="container">
+    <h2>Health Alerts</h2>
+    <div id="alerts"></div>
+</section>
+
+<footer>
+    <p>Smart Dairy Cow Monitoring | Student Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
